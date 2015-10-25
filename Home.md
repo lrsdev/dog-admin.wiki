@@ -1,1 +1,1 @@
-
+Please see https://github.com/lrsdev/dog-rails/wiki
